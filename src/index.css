@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --fs-bg: #f7f9fc;
+    --fs-surface: #ffffff;
+    --fs-surface-soft: #f0f5fa;
+    --fs-text: #1e293b;
+    --fs-text-muted: #52637a;
+    --fs-primary: #3b729f;
+    --fs-sage: #2f8568;
+    --fs-lavender: #6d5cae;
+    --fs-amber: #b7791f;
+  }
+
+  html {
+    font-family: "Segoe UI", "Nunito", "Quicksand", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--fs-text);
+    background-color: var(--fs-bg);
+  }
+
+  /* Calm accessibility focus ring */
+  *:focus-visible {
+    outline: 3px solid #7fb3d5;
+    outline-offset: 2px;
+    border-radius: 0.5rem;
+  }
+}
+
+/* Respect reduced motion and prevent jarring/flashing transitions */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

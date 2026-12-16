@@ -1,0 +1,9 @@
+{
+  "name": "FocusStep Adaptive Learning",
+  "short_name": "FocusStep",
+  "description": "Calm, positive-reinforcement learning games and task helper for working memory, attention, and pattern recognition.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F9FC",
+  "theme_color": "#4F7CAC"
+}

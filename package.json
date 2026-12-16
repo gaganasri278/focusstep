@@ -1,0 +1,25 @@
+{
+  "name": "focusstep",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "FocusStep - An Adaptive Learning and Skill Development Platform for Students with ADHD and Learning Disabilities",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:engines": "node --test tests/engines.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "vite": "^6.2.0"
+  }
+}
